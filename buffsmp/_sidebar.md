@@ -4,7 +4,7 @@
 * [⚔️ Strength SMP · Archiv](/strength/README.md)
 * [🧭 Hub & Network Rules](/hub/README.md)
 
-* **⚔️ BUFFSMP · SEASON 8 IN ENTWICKLUNG**
+* **⚔️ BUFFSMP**
   * [Übersicht](/buffsmp/README.md)
   * [BuffSMP Rules](/buffsmp/rules.md)
   * [Beitritt & Start](/buffsmp/join.md)

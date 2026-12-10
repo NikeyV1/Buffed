@@ -3,7 +3,7 @@
 ## 🌐 Allgemein
 
 ### Welche Server gibt es?
-BuffSMP Season 8 ist in Entwicklung und soll am **18. Dezember 2026** starten. Strength SMP ist nach THE LAST EYE abgeschlossen; der Vanilla SMP ist offline. Die früheren Seasons bleiben im [Server-Archiv](/README.md) erhalten.
+Zum Network gehören Duels und Murder. BuffSMP ist der Survival-SMP mit besonderen Fähigkeiten. Die früheren Seasons findest du im [Server-Archiv](/README.md).
 
 ### Wo gelten die Network Rules?
 **Überall** — auf jedem Buffed-Server, im Discord und in jedem offiziellen Channel. Siehe [Network Rules](/hub/network-rules.md).
@@ -22,7 +22,7 @@ Verweigern, Disconnect oder Modifikation des Systems = Ban. Details in den [Netw
 ## 🚪 Beitritt
 
 ### Wie joine ich einen Server?
-`buffed.mineserver.top` führt ins Network. BuffSMP Season 8 ist noch nicht gestartet; Zugangsdaten und Beitrittsprozess werden vor dem Start bekanntgegeben. Aktuelle Ankündigungen findest du im [Discord](https://discord.gg/RqK8Yuaxkm).
+`buffed.mineserver.top` führt ins Network. Informationen zum Zugang für BuffSMP findest du auf der [Beitrittsseite](/buffsmp/join.md).
 
 - [Network & Beitritt](/hub/network.md)
 - [Server-Archive](/README.md)

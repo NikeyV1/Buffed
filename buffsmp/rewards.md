@@ -40,7 +40,7 @@ Meilensteine zählen die Gesamtzahl abgeschlossener Tagesziele.
 
 ## ⏱️ Wöchentliches Playtime-Leaderboard
 
-Zusätzlich zählt das Plugin die Spielzeit im Survival- und Adventure-Modus. Die drei höchsten Wochenwerte erhalten:
+Für die Wochenrangliste zählt die Spielzeit im Survival- und Adventure-Modus. Die drei höchsten Wochenwerte erhalten:
 
 | Platz | Belohnung |
 | --- | --- |
@@ -56,7 +56,11 @@ Es gibt drei Stufen: **Funken**, **Flammen** und **Inferno**. Eine Kiste startet
 
 ## 🏁 Quest-Events
 
-Das Plugin kann zeitlich begrenzte Aufgaben und Wettbewerbe starten. Mit **`/event`** siehst du das aktuelle Event. Im Standard ist täglich **18:00 Uhr Berliner Zeit** vorgesehen, bei mindestens zwei Online-Spielern; Aufgaben, Zeiten und Belohnungen können serverseitig angepasst werden. Die Standardbelohnungen betragen für Platz 1 **2 BuffPoints und 800 XP**, für Platz 2 **1 BuffPoint und 300 XP**, für Platz 3 **1 BuffPoint und 150 XP**; weitere erfolgreiche Teilnehmer erhalten **60 XP**.
+Quest-Events sind zeitlich begrenzte Aufgaben oder Wettbewerbe. Mit **`/event`** siehst du, welches Event gerade läuft. Standardmäßig ist täglich um **18:00 Uhr Berliner Zeit** ein Event angesetzt, wenn mindestens zwei Spieler online sind.
 
-> **Entwicklungsstand**
-> Die Belohnungen entsprechen dem aktuellen Plugin-Code und können bis zum geplanten Season-Start am **18. Dezember 2026** noch angepasst werden.
+| Platz | Standardbelohnung |
+| --- | --- |
+| 1. Platz | 2 BuffPoints und 800 XP |
+| 2. Platz | 1 BuffPoint und 300 XP |
+| 3. Platz | 1 BuffPoint und 150 XP |
+| Weitere erfolgreiche Teilnehmer | 60 XP |

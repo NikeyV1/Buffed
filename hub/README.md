@@ -4,7 +4,7 @@ Hier findest du den Einstieg ins Buffed Network und alles, was für jeden Buffed
 
 ## 🌐 [Network & Beitritt](/hub/network.md)
 
-`buffed.mineserver.top` führt ins Network. **BuffSMP Season 8** ist in Entwicklung und startet voraussichtlich am **18. Dezember 2026**. Strength SMP und Vanilla SMP bleiben als Archive erhalten.
+`buffed.mineserver.top` führt ins Network. Infos zu Buffs, Ritualen und Beitritt findest du im [BuffSMP-Wiki](/buffsmp/README.md).
 
 ## 📜 [Network Rules](/hub/network-rules.md)
 
@@ -28,7 +28,7 @@ Antworten zu Servern, Beitritt, Mods und Community.
 | Ebene | Geltungsbereich |
 | --- | --- |
 | [Network Rules](/hub/network-rules.md) | Gesamtes Netzwerk und offizielle Plattformen; haben Vorrang |
-| [BuffSMP](/buffsmp/rules.md) | Regeln für die geplante BuffSMP-Season |
+| [BuffSMP](/buffsmp/rules.md) | Regeln für BuffSMP |
 | [Strength SMP](/strength/rules.md) | Archivregeln der abgeschlossenen Strength-SMP-Season |
 | [Vanilla SMP](/vanilla/rules.md) | Archiv des früheren Vanilla-SMP-Regelwerks |
 

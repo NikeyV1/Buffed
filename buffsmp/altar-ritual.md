@@ -24,9 +24,9 @@ Diese Variante entspricht dem klassischen **Altar-Ritual** und zählt als **Ritu
 - **1 Token** *(wird verbraucht)*
 - Für ein erneutes Ritual eines bereits freigeschalteten Buffs wird ein **Ritual-Pergament** verbraucht.
 - Das **alte Buff-Item** muss sich im Inventar befinden
-- Mindestens **6 Spieler** müssen online sein; bei aktiviertem Spawn-Protection-Plugin zählen geschützte Spieler nicht mit.
+- Mindestens **6 Spieler** müssen online sein. Spieler mit aktivem Spawn-Schutz zählen nicht mit.
 - Es darf kein anderes Ritual laufen; Legendary-Buffs können nicht per Ritual aktiviert werden.
-- Das Ritual muss laut Plugin-Zeitprüfung bis **22:32 Uhr Berliner Zeit** enden; die angezeigte Nachricht nennt 22:30 Uhr.
+- Plane dein Ritual so, dass es bis **22:30 Uhr Berliner Zeit** endet. Diese Uhrzeit zeigt das Spiel an. Die Startprüfung lässt zwei Minuten Spielraum.
 - **Ritualdauer:**
     - Normale Buffs → **25 Minuten**
     - Utility Buffs → **18 Minuten**
@@ -51,7 +51,7 @@ Diese Variante entspricht dem klassischen **Altar-Ritual** und zählt als **Ritu
     - **Kein altes Buff-Item vorhanden**
         - Ritual scheitert
 
-Bei einem Fehlschlag stellt das Plugin den vorherigen Buff wieder her, sofern er zwischenzeitlich nicht anderweitig verändert wurde. Auch die vorherige Essence wird unter dieser Voraussetzung wiederhergestellt. Hat das Ritual mindestens zehn Minuten gedauert, gilt anschließend ein Ritual-Cooldown von einer Stunde.
+Scheitert das Ritual, erhältst du deinen vorherigen Buff und deine vorherige Essence zurück, sofern sie während des Rituals nicht anderweitig gewechselt wurden. Nach einem Ritual, das mindestens zehn Minuten lief, musst du eine Stunde bis zum nächsten Ritual warten.
 
 ---
 
@@ -68,5 +68,5 @@ Bei einem Fehlschlag stellt das Plugin den vorherigen Buff wieder her, sofern er
 
 ## 💬 Discord-Integration
 
-- Start und Ende von Ritualen können über einen konfigurierten Discord-Webhook angekündigt werden. Der Ziel-Channel hängt von der Serverkonfiguration ab.
+- Start und Ende von Ritualen können im Discord angekündigt werden.
 - Direkte Aktivierungen von Legendary-Buffs können ebenfalls angekündigt werden.

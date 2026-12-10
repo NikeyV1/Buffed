@@ -4,11 +4,14 @@ Ein Rückblick auf die bisherigen BuffSMP-Seasons und das, was sie besonders gem
 
 ---
 
-## 🚧 Season 8 — In Entwicklung
+## Season 8: Architect und Mining Frenzy
 
 - **Geplanter Start:** 18. Dezember 2026
-- **Status:** Noch nicht gestartet; Version und Beitritt werden bekanntgegeben.
-- Neu im Entwicklungsstand: Architect, überarbeitetes Grinding, Buff-Fragmente und Token-Rezepte sowie Quest- und Spielzeitbelohnungen.
+- **Architect** kann Flächen abbauen und Bauteile wie Wände oder Böden aus Material in der Offhand platzieren.
+- **Grinding** baut mit Mining Frenzy zusammenhängende Erzadern und kurze Tunnel ab.
+- Für normale **Buff-Tokens** brauchst du zwei Buff-Fragmente. Spielzeitziele und Quest-Events bringen zusätzliche Belohnungen.
+
+[Infos zum Beitritt](/buffsmp/join.md)
 
 ---
 

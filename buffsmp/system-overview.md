@@ -1,8 +1,6 @@
 # Systemübersicht
 
-Diese Seite gibt eine **kompakte Übersicht über die grundlegenden Mechaniken** des Buff SMP, ohne Inhalte aus den Buff-, Essence- oder Ritualseiten zu wiederholen.
-
-Hier werden insbesondere das **Punkte-System**, Buff-Progression, Shops und allgemeine Regeln beschrieben.
+Mit BuffPoints kaufst du Tokens, Essences und Items. Dein Punktestand entscheidet außerdem, ob du aktive Buff-Fähigkeiten nutzen kannst.
 
 ---
 
@@ -74,9 +72,9 @@ Der Punkte-Shop ist in drei Bereiche aufgeteilt:
 
 ### Buff-Fragmente
 
-Ein **Buff-Fragment** wird für normale Buff-Token benötigt. Es kostet **1 BuffPoint** im Shop; Belohnungskisten können ebenfalls Fragmente enthalten. Für ein normales Buff-Token brauchst du **2 Fragmente**, **6 Diamantblöcke** und das jeweilige Basis-Item. Das Dragon-Token verwendet ein separates Rezept. Der Trickster besitzt im aktuellen Plugin-Code kein Token-Crafting-Rezept.
+Ein **Buff-Fragment** kostet **1 BuffPoint** und kann auch in Belohnungskisten vorkommen. Für ein normales Buff-Token brauchst du **2 Fragmente**, **6 Diamantblöcke** und das jeweilige Basis-Item. Das Dragon-Token hat ein eigenes Rezept. Den Trickster-Token kannst du nicht craften.
 
-Die vollständigen Rezepte und die noch ausstehenden neuen Rezeptbilder stehen im [Rezept-Guide](/buffsmp/recipes.md).
+Die Zutaten und Bilder stehen im [Rezept-Guide](/buffsmp/recipes.md).
 
 ---
 

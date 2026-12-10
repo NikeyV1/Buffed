@@ -19,9 +19,9 @@ Das Wiki für das Buffed Network: Spielmodi, Regeln und vergangene SMP-Seasons.
 
 Die [Network Rules](/hub/network-rules.md) gelten auf dem gesamten Network. Aktuelle Informationen zu den Spielmodi findest du im [Discord](https://discord.gg/RqK8Yuaxkm).
 
-## 🚧 BuffSMP · Season 8
+## ⚔️ BuffSMP · Season 8
 
-Die nächste BuffSMP-Season ist in Entwicklung und startet voraussichtlich am **18. Dezember 2026**. [Zur Season-8-Übersicht →](/buffsmp/README.md)
+Survival mit besonderen Fähigkeiten, Essences und Altar-Ritualen. [Zum BuffSMP-Wiki →](/buffsmp/README.md)
 
 ## 🗂️ Frühere SMP-Seasons
 

@@ -1,6 +1,6 @@
 # Rezepte
 
-Auf dieser Seite findest du die Crafting-Rezepte des Buff-Systems. Die folgenden Zutaten stammen aus dem aktuellen Season-8-Entwicklungsstand.
+Hier findest du die Rezepte für Buff-Tokens und das Reroll Book.
 
 ---
 
@@ -94,7 +94,7 @@ Du brauchst pro Rezept **6 Diamantblöcke** und **2 Buff-Fragmente**. Das Warden
 
 ![Cavalry Buff Token](../images/recipes/season8/cavalry.png)
 
-*Das Rezeptbild wurde aus vorhandenen Screenshots zusammengesetzt.*
+*Illustration zum Rezept.*
 
 #### Architect Buff Token
 
@@ -112,7 +112,7 @@ Diamantblock | Smaragdblock | Diamantblock
 
 ### Trickster
 
-Für den Trickster ist im aktuellen Plugin-Code kein Token-Crafting-Rezept registriert.
+Den Trickster-Token kannst du nicht craften.
 
 ---
 
@@ -134,7 +134,7 @@ Diamantblock | Netherite-Schrott | Diamantblock
 
 ## 🗃️ Season-7-Rezeptbilder
 
-Die folgenden Screenshots stammen aus dem bisherigen Wiki-Stand. Ob diese Serverrezepte in Season 8 bestehen bleiben, ist im aktuellen BuffSMP-Plugin-Code nicht festgelegt.
+Hier findest du die Rezeptbilder aus Season 7.
 
 <details>
   <summary>Frühere Buff-Token-Rezepte</summary>
@@ -157,8 +157,3 @@ Die folgenden Screenshots stammen aus dem bisherigen Wiki-Stand. Ob diese Server
 ![Cobweb · Season 7](../images/recipes/cobwebrecipe.png)
 
 </details>
-
----
-
-> [!TIP]
-> Der aktuelle Season-8-Stand kann sich bis zum Start noch ändern. Fehlende Rezeptfotos ergänzen wir, sobald sie aus dem Spiel vorliegen.
