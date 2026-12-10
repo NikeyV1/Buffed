@@ -161,7 +161,6 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 ---
 
 ### Architect Buff
-- **Item:** Netherite-Spitzhacke
 - **Rechtsklick – Excavation:** Baut für 20 Sekunden geeignete Baumaterialien in einer 3×3-Fläche ab; Erze und Funktionsblöcke sind ausgenommen *(100 Sek)*.
 - **Sneak + Rechtsklick – Blueprint:** Aktiviert für 45 Sekunden einen Baumodus *(135 Sek)*. Mit Baumaterial in der Offhand platziert Rechtsklick mehrere Blöcke; Sneak + Rechtsklick wechselt zwischen Line (5×1), Wall (3×3) und Floor (3×3).
 - **Passiv:** Verbrauchte Baumaterialien in der Offhand werden aus dem Inventar nachgefüllt.
