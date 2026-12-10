@@ -22,7 +22,7 @@ Verweigern, Disconnect oder Modifikation des Systems = Ban. Details in den [Netw
 ## 🚪 Beitritt
 
 ### Wie joine ich einen Server?
-`buffed.mineserver.top` führt ins Network. Informationen zum Zugang für BuffSMP findest du auf der [Beitrittsseite](/buffsmp/join.md).
+`buffed.mineserver.top` führt ins Network. Ankündigungen zum Zugang für BuffSMP findest du im [Buffed Discord](https://discord.gg/RqK8Yuaxkm).
 
 - [Network & Beitritt](/hub/network.md)
 - [Server-Archive](/README.md)

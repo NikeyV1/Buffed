@@ -7,7 +7,6 @@
 * **⚔️ BUFFSMP**
   * [Übersicht](/buffsmp/README.md)
   * [BuffSMP Rules](/buffsmp/rules.md)
-  * [Beitritt & Start](/buffsmp/join.md)
   * [Seasons](/buffsmp/seasons.md)
 
 * **🔮 Buff-System**

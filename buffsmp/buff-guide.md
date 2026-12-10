@@ -4,20 +4,9 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 
 ## 📘 Detaillierte Buff-Beschreibungen
 
-### Grinding Buff
-- **Rechtsklick – Mining Frenzy:** Haste II für 30 Sekunden; zusammenhängende Erzadern werden abgebaut, bei passendem Gestein bis zu zwei zusätzliche Blöcke in die Tiefe *(120 Sek)*
-- **Sneaken beim Abbauen:** Verhindert den zusätzlichen Ader- und Tunnelabbau.
-- **Passiv:**
-    - Permanent *Hero of the Village II*
-    - Auto-Smelt bei Erzen
-
----
-
-### Architect Buff
-- **Item:** Netherite-Spitzhacke
-- **Rechtsklick – Excavation:** Baut für 20 Sekunden geeignete Baumaterialien in einer 3×3-Fläche ab; Erze und Funktionsblöcke sind ausgenommen *(100 Sek)*.
-- **Sneak + Rechtsklick – Blueprint:** Aktiviert für 45 Sekunden einen Baumodus *(135 Sek)*. Mit Baumaterial in der Offhand platziert Rechtsklick mehrere Blöcke; Sneak + Rechtsklick wechselt zwischen Line (5×1), Wall (3×3) und Floor (3×3).
-- **Passiv:** Verbrauchte Baumaterialien in der Offhand werden aus dem Inventar nachgefüllt.
+### Archer Buff
+- **Rechtsklick:** Sättigung II für 5 Sekunden *(120 Sek)*
+- **Rechtsklick + Sneaken:** Schießt einen extrem starken Pfeil *(14 Sek)*
 
 ---
 
@@ -27,17 +16,21 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 
 ---
 
-### Archer Buff
-- **Rechtsklick:** Sättigung II für 5 Sekunden *(120 Sek)*
-- **Rechtsklick + Sneaken:** Schießt einen extrem starken Pfeil *(14 Sek)*
+### Grinding Buff
+- **Rechtsklick – Mining Frenzy:** Haste II für 30 Sekunden; zusammenhängende Erzadern werden abgebaut, bei passendem Gestein bis zu zwei zusätzliche Blöcke in die Tiefe *(120 Sek)*
+- **Sneaken beim Abbauen:** Verhindert den zusätzlichen Ader- und Tunnelabbau.
+- **Passiv:**
+    - Permanent *Hero of the Village II*
+    - Auto-Smelt bei Erzen
 
 ---
 
-### Tank Buff
-- **Rechtsklick + Sneaken:** Resistenz II + Absorption II für 30 Sekunden *(100 Sek)*
-- **Passiv:**
-    - Das Tank-Schild hat Haltbarkeit, Mending und Unbreaking III. Ist es aufgebraucht, kann es bis zur Reparatur nicht benutzt werden, bleibt aber erhalten.
-    - Wird das Schild deaktiviert, wird der Angreifer zurückgestoßen und erhält Schaden *(35 Sek Cooldown)*
+### Dragon Buff *(Legendary)*
+- **Item:** Netherite Sword mit Sharpness VII
+- **Rechtsklick:**
+    - Drachenatem-Wolke
+    - Heilt zusätzlich den Spieler innerhalb der Wolke *(30 Sek)*
+- **Rechtsklick + Sneaken:** Spawnt 4 Endkristalle, die dich heilen und die Rüstung repariert *(100 Sek)*
 
 ---
 
@@ -49,9 +42,11 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 
 ---
 
-### Wither Buff
-- **Rechtsklick:** Schießt einen Wither-Schädel *(20 Sek)*
-- **Rechtsklick + Sneaken:** Für 20 sek erhalten geschlagene Spieler Wither III für 10 Sekunden *(120 Sek)*
+### Tank Buff
+- **Rechtsklick + Sneaken:** Resistenz II + Absorption II für 30 Sekunden *(100 Sek)*
+- **Passiv:**
+    - Das Tank-Schild hat Haltbarkeit, Mending und Unbreaking III. Ist es aufgebraucht, kann es bis zur Reparatur nicht benutzt werden, bleibt aber erhalten.
+    - Wird das Schild deaktiviert, wird der Angreifer zurückgestoßen und erhält Schaden *(35 Sek Cooldown)*
 
 ---
 
@@ -61,12 +56,9 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 
 ---
 
-### Dragon Buff *(Legendary)*
-- **Item:** Netherite Sword mit Sharpness VII
-- **Rechtsklick:**
-    - Drachenatem-Wolke
-    - Heilt zusätzlich den Spieler innerhalb der Wolke *(30 Sek)*
-- **Rechtsklick + Sneaken:** Spawnt 4 Endkristalle, die dich heilen und die Rüstung repariert *(100 Sek)*
+### Wither Buff
+- **Rechtsklick:** Schießt einen Wither-Schädel *(20 Sek)*
+- **Rechtsklick + Sneaken:** Für 20 sek erhalten geschlagene Spieler Wither III für 10 Sekunden *(120 Sek)*
 
 ---
 
@@ -103,6 +95,21 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 
 ---
 
+### Trickster Buff *(Legendary)*
+- **Rechtsklick:**
+  - Teleportiert den Spieler nach oben
+  - Setzt alle Gegner in der Nähe in Cobwebs
+  - Deaktiviert Schilde betroffener Gegner
+  - Trifft man einen Gegner, verursacht der Angriff Flächenschaden *(65 Sek)*
+- **Rechtsklick + Sneaken:**
+  - Re-pottet den Spieler mit
+    - Speed
+    - Strength
+    - Fire Resistance *(20 Sek)*
+- **Passiv:** Positive Trank-Effekte wirken 50 % länger
+
+---
+
 ### Cavalry Buff
 - **Rechtsklick:**
   - Beschwört ein Pferd und stürmt vorwärts
@@ -134,21 +141,6 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 
 ---
 
-### Trickster Buff *(Legendary)*
-- **Rechtsklick:**
-  - Teleportiert den Spieler nach oben
-  - Setzt alle Gegner in der Nähe in Cobwebs
-  - Deaktiviert Schilde betroffener Gegner
-  - Trifft man einen Gegner, verursacht der Angriff Flächenschaden *(65 Sek)*
-- **Rechtsklick + Sneaken:**
-  - Re-pottet den Spieler mit
-    - Speed
-    - Strength
-    - Fire Resistance *(20 Sek)*
-- **Passiv:** Positive Trank-Effekte wirken 50 % länger
-
----
-
 ### Duelist Buff
 - **Rechtsklick:**
   - Aktiviert eine Parierhaltung für 3 Sekunden
@@ -165,3 +157,11 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 - **Rechtsklick + Sneaken:** Zapft das Leben des nächsten Feindes in 15 Blöcken an
   - Ziel erhält Poison II + Slowness II für 8 Sekunden
   - Jeder Treffer auf das gezapfte Ziel heilt dich für 35 % des verursachten Schadens *(90 Sek)*
+
+---
+
+### Architect Buff
+- **Item:** Netherite-Spitzhacke
+- **Rechtsklick – Excavation:** Baut für 20 Sekunden geeignete Baumaterialien in einer 3×3-Fläche ab; Erze und Funktionsblöcke sind ausgenommen *(100 Sek)*.
+- **Sneak + Rechtsklick – Blueprint:** Aktiviert für 45 Sekunden einen Baumodus *(135 Sek)*. Mit Baumaterial in der Offhand platziert Rechtsklick mehrere Blöcke; Sneak + Rechtsklick wechselt zwischen Line (5×1), Wall (3×3) und Floor (3×3).
+- **Passiv:** Verbrauchte Baumaterialien in der Offhand werden aus dem Inventar nachgefüllt.

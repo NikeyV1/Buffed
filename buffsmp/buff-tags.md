@@ -7,15 +7,9 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 
 ## 🧭 Buffs & Rollen
 
-### Grinding Buff
-**Tags:** Utility
-- Fokus auf Ressourcen, Farming und Fortschritt
-
----
-
-### Architect Buff
-**Tags:** Utility / Bauen
-- Flächenabbau und Platzieren größerer Bauformen
+### Archer Buff
+**Tags:** Damage Dealer / Defensiv
+- Starker Fernkampf mit hohem Schadenspotenzial
 
 ---
 
@@ -25,15 +19,15 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 
 ---
 
-### Archer Buff
-**Tags:** Damage Dealer / Defensiv
-- Starker Fernkampf mit hohem Schadenspotenzial
+### Grinding Buff
+**Tags:** Utility
+- Fokus auf Ressourcen, Farming und Fortschritt
 
 ---
 
-### Tank Buff
-**Tags:** Defensiv
-- Schadensreduktion, Absorption und Schutzmechaniken
+### Dragon Buff *(Legendary)*
+**Tags:** Support / Hybrid
+- Selbstheilung, Sustain und offensive Präsenz
 
 ---
 
@@ -43,9 +37,9 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 
 ---
 
-### Wither Buff
-**Tags:** Control
-- Starke Debuffs und dauerhafter Druck auf Gegner
+### Tank Buff
+**Tags:** Defensiv
+- Schadensreduktion, Absorption und Schutzmechaniken
 
 ---
 
@@ -55,9 +49,9 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 
 ---
 
-### Dragon Buff *(Legendary)*
-**Tags:** Support / Hybrid
-- Selbstheilung, Sustain und offensive Präsenz
+### Wither Buff
+**Tags:** Control
+- Starke Debuffs und dauerhafter Druck auf Gegner
 
 ---
 
@@ -85,6 +79,12 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 
 ---
 
+### Cavalry Buff
+**Tags:** Damage Dealer / Support / Control
+- Greift mit einem berittenen Ansturm an, verlangsamt Gegner und stärkt Verbündete
+
+---
+
 ### Adventurer Buff
 **Tags:** Utility
 - Quality-of-Life, Mobilität und schneller Progress
@@ -103,7 +103,21 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 
 ---
 
+### Architect Buff
+**Tags:** Utility / Bauen
+- Flächenabbau und Platzieren größerer Bauformen
+
+---
+
 ## 🏷️ Übersicht der Buff-Tags
+
+### 🏗️ Bauen
+- Platziert Bauformen aus vorhandenen Materialien und baut Flächen ab.
+
+### 🔀 Hybrid
+- Kombiniert mehrere Rollen, etwa Schaden und Selbstheilung.
+
+---
 
 ### 🔥 Damage Dealer
 **Rolle:** Schaden verursachen

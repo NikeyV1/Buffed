@@ -23,5 +23,4 @@ BuffSMP verbindet Minecraft-Survival mit besonderen Fähigkeiten. Jeder Spieler 
 | Punkte, Shop und Befehle nachschlagen | [Systemübersicht](/buffsmp/system-overview.md) |
 | Tagesziele, Wochenbelohnungen und Quest-Events verstehen | [Belohnungen](/buffsmp/rewards.md) |
 | Die Regeln für Kämpfe, Basen und Teams lesen | [BuffSMP-Regeln](/buffsmp/rules.md) |
-| Starttermin und Infos zum Beitritt finden | [Beitritt](/buffsmp/join.md) |
-| Frühere Seasons nachlesen | [Season-Übersicht](/buffsmp/seasons.md) |
+| Starttermin und frühere Seasons nachlesen | [Season-Übersicht](/buffsmp/seasons.md) |

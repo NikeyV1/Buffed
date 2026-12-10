@@ -12,7 +12,7 @@ Die Adresse verbindet dich mit dem **Network**. Den gewünschten Server wählst 
 2. Trage `buffed.mineserver.top` als Serveradresse ein und verbinde dich.
 3. Nutze die Angebote, die in der Lobby verfügbar sind.
 
-Starttermin und Zugang zu BuffSMP findest du auf der [Beitrittsseite](/buffsmp/join.md). Die Seiten zu Strength SMP und Vanilla SMP bleiben als Archive verfügbar.
+Den Starttermin für BuffSMP findest du in der [Season-Übersicht](/buffsmp/seasons.md). Die Seiten zu Strength SMP und Vanilla SMP bleiben als Archive verfügbar.
 
 Die [Network Rules](/hub/network-rules.md) gelten netzwerkweit. Die jeweiligen Server-Regeln ergänzen sie, soweit ein Server-Angebot aktiv ist.
 

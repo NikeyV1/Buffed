@@ -4,7 +4,7 @@ Hier findest du den Einstieg ins Buffed Network und alles, was für jeden Buffed
 
 ## 🌐 [Network & Beitritt](/hub/network.md)
 
-`buffed.mineserver.top` führt ins Network. Infos zu Buffs, Ritualen und Beitritt findest du im [BuffSMP-Wiki](/buffsmp/README.md).
+`buffed.mineserver.top` führt ins Network. Infos zu Buffs und Ritualen findest du im [BuffSMP-Wiki](/buffsmp/README.md).
 
 ## 📜 [Network Rules](/hub/network-rules.md)
 

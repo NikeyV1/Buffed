@@ -28,126 +28,6 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 
 ---
 
-## 🗡️ Assassin Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Shadow Step**
-- Nach Teleportation: **Unsichtbarkeit (10 Sek)**
-- Getroffene Gegner sind kurzzeitig **bewegungsunfähig**
-
-**Web Trap**
-- Spinnennetz verursacht **Gift III (8 Sek)**
-
-### 💫 Passive Ability Changes
-
-**Hinterrücks-Angriffe**
-- Angriffe von hinten verursachen **+30 % Schaden**
-
----
-
-## 🐎 Cavalry Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Trampling**
-- Pferd hinterlässt eine **brennende Spur**
-- Pferd wird zu einem **Skelettpferd**
-    - Mehr Geschwindigkeit
-    - Kann höhere Blöcke erklimmen
-- Gegner in der Nähe erleiden:
-  - **kontinuierlichen Schaden**
-  - werden **leicht zum Pferd hingezogen**
-
-**Banner of War**
-- Verbündete in der Nähe erhalten für **20 Sekunden**:
-    - Strength II
-    - Resistance I
-
-**Freeze AoE**
-- Frost-Fähigkeit wirkt nun als **Flächenangriff (AoE)**
-
-### 💫 Passive Ability Changes
-
-**Cobweb-Resistenz**
-- Spinnweben lösen sich **sofort** beim Berühren auf
-
----
-
-## 🐉 Dragon Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Dragon's Breath**
-- Repariert langsam die **Rüstung**
-
-**Guardian Crystals**
-- Spieler erhalten **Resistance**, solange sie sich nahe Endkristallen aufhalten
-
-**Atem des Drachen**
-- Rechtsklick feuert eine **explodierende Lingering Potion**
-- Effekte:
-    - Slow Falling
-    - Instant Damage
-
----
-
-## ⛏️ Grinding Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Haste**
-- Verleiht jetzt **Haste III** *(statt II)*
-
-### 💫 Passive Ability Changes
-
-**Doppelte Drops**
-- Ausgewählte natürliche Erzblöcke, Ancient Debris und Sand liefern doppelte Drops. Selbst platzierte Blöcke erhalten diesen Bonus nicht; mit Silk Touch greift er ebenfalls nicht.
-
-**Erfahrungsbonus**
-- **20 % Chance** auf 5 zusätzliche EXP beim Abbauen mit der Grinding-Spitzhacke
-
----
-
-## 🏗️ Architect Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Excavation**
-- Abbaufläche: **5×3 Blöcke** *(statt 3×3)*
-- Dauer: **30 Sekunden** *(statt 20)*
-- Unterstützt zusätzlich Erde, Sand und Kies
-
-**Blueprint**
-- Line: 9×1; Wall und Floor: jeweils 5×5
-- Neuer Modus Frame: hohler 7×5-Rahmen
-
-### 💫 Passive Ability Changes
-
-**Extended Reach**
-- Permanent **+2 Blöcke Baureichweite**, solange die Essence aktiv ist
-
----
-
-## 🛡️ Guardian Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Guardian's**
-- Wächter bleiben **40 Sekunden** aktiv *(statt 30)*
-- Alle 10 Sekunden:
-    - Stoßen Gegner zurück
-    - Verursachen **Weakness**
-- Verursachen **deutlich mehr Schaden**
-
-**Inflict**
-- Gegner erhalten zusätzlich **Nausea**
-- Verbündete werden:
-    - Unsichtbar
-    - Erhalten Regeneration
-
----
-
 ## ✨ Magic Essence
 
 ### ⚔️ Aktive Ability Changes
@@ -173,21 +53,60 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 
 ---
 
-## ⚡ Storm Essence
+## ⛏️ Grinding Essence
 
 ### ⚔️ Aktive Ability Changes
 
-**Thunder Javelin**
-- 50 % Chance auf einen zweiten Javelin
-- Stun dauert 4 Sekunden *(statt 3)*
-
-**Chain Lightning**
-- Trifft **2 zusätzliche Entities**
+**Haste**
+- Verleiht jetzt **Haste III** *(statt II)*
 
 ### 💫 Passive Ability Changes
 
-**Elektroschild**
-- **20 % Chance**, dass Angreifer einen elektrischen Schock erhalten
+**Doppelte Drops**
+- Ausgewählte natürliche Erzblöcke, Ancient Debris und Sand liefern doppelte Drops. Selbst platzierte Blöcke erhalten diesen Bonus nicht; mit Silk Touch greift er ebenfalls nicht.
+
+**Erfahrungsbonus**
+- **20 % Chance** auf 5 zusätzliche EXP beim Abbauen mit der Grinding-Spitzhacke
+
+---
+
+## 🐉 Dragon Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Dragon's Breath**
+- Repariert langsam die **Rüstung**
+
+**Guardian Crystals**
+- Spieler erhalten **Resistance**, solange sie sich nahe Endkristallen aufhalten
+
+**Atem des Drachen**
+- Rechtsklick feuert eine **explodierende Lingering Potion**
+- Effekte:
+    - Slow Falling
+    - Instant Damage
+
+---
+
+## ⚔️ Warrior Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Dash Ability**
+- Größere Dash-Distanz
+
+**Warrior Ability**
+- Noch mehr Schaden
+- Höhere Angriffsgeschwindigkeit
+- Kein Knockback während der Fähigkeit
+
+### 💫 Passive Ability Changes
+
+**Lebensraub**
+- Mob-Kills heilen **10 Herzen**
+
+**Schild-Disable**
+- Deaktivierte Schilde bleiben **länger deaktiviert**
 
 ---
 
@@ -231,28 +150,6 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 
 ---
 
-## ⚔️ Warrior Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Dash Ability**
-- Größere Dash-Distanz
-
-**Warrior Ability**
-- Noch mehr Schaden
-- Höhere Angriffsgeschwindigkeit
-- Kein Knockback während der Fähigkeit
-
-### 💫 Passive Ability Changes
-
-**Lebensraub**
-- Mob-Kills heilen **10 Herzen**
-
-**Schild-Disable**
-- Deaktivierte Schilde bleiben **länger deaktiviert**
-
----
-
 ## ☠️ Wither Essence
 
 ### ⚔️ Aktive Ability Changes
@@ -271,6 +168,114 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 **Wither Shield**
 - Unter **50 % HP**:
     - Reduziert Schaden um **30 %**
+
+---
+
+## 🗡️ Assassin Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Shadow Step**
+- Nach Teleportation: **Unsichtbarkeit (10 Sek)**
+- Getroffene Gegner sind kurzzeitig **bewegungsunfähig**
+
+**Web Trap**
+- Spinnennetz verursacht **Gift III (8 Sek)**
+
+### 💫 Passive Ability Changes
+
+**Hinterrücks-Angriffe**
+- Angriffe von hinten verursachen **+30 % Schaden**
+
+---
+
+## ⚡ Storm Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Thunder Javelin**
+- 50 % Chance auf einen zweiten Javelin
+- Stun dauert 4 Sekunden *(statt 3)*
+
+**Chain Lightning**
+- Trifft **2 zusätzliche Entities**
+
+### 💫 Passive Ability Changes
+
+**Elektroschild**
+- **20 % Chance**, dass Angreifer einen elektrischen Schock erhalten
+
+---
+
+## 🛡️ Guardian Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Guardian's**
+- Wächter bleiben **40 Sekunden** aktiv *(statt 30)*
+- Alle 10 Sekunden:
+    - Stoßen Gegner zurück
+    - Verursachen **Weakness**
+- Verursachen **deutlich mehr Schaden**
+
+**Inflict**
+- Gegner erhalten zusätzlich **Nausea**
+- Verbündete werden:
+    - Unsichtbar
+    - Erhalten Regeneration
+
+---
+
+## 🎭 Trickster Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Impact**
+- Gegner in der Nähe erhalten:
+    - Slow Falling
+    - Darkness
+- Während der Teleportation:
+    - Trickster ist **unsterblich**, bis Bodenkontakt
+
+### 💫 Passive Ability Changes
+
+**Wind Charges**
+- **50 % Chance**, nicht verbraucht zu werden
+
+**Mace Combo**
+- Jeder Mace Smash:
+    - Erhöht temporär den Stärke-Effekt um **+1 Level**
+
+**Death Ban**
+- Getötete Spieler werden **permanent gebannt**
+
+---
+
+## 🐎 Cavalry Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Trampling**
+- Pferd hinterlässt eine **brennende Spur**
+- Pferd wird zu einem **Skelettpferd**
+    - Mehr Geschwindigkeit
+    - Kann höhere Blöcke erklimmen
+- Gegner in der Nähe erleiden:
+  - **kontinuierlichen Schaden**
+  - werden **leicht zum Pferd hingezogen**
+
+**Banner of War**
+- Verbündete in der Nähe erhalten für **20 Sekunden**:
+    - Strength II
+    - Resistance I
+
+**Freeze AoE**
+- Frost-Fähigkeit wirkt nun als **Flächenangriff (AoE)**
+
+### 💫 Passive Ability Changes
+
+**Cobweb-Resistenz**
+- Spinnweben lösen sich **sofort** beim Berühren auf
 
 ---
 
@@ -300,31 +305,6 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 - **Harmony of Nature**:
     - Mobs greifen dich nicht an,
       solange du sie nicht angreifst
-
----
-
-## 🎭 Trickster Essence
-
-### ⚔️ Aktive Ability Changes
-
-**Impact**
-- Gegner in der Nähe erhalten:
-    - Slow Falling
-    - Darkness
-- Während der Teleportation:
-    - Trickster ist **unsterblich**, bis Bodenkontakt
-
-### 💫 Passive Ability Changes
-
-**Wind Charges**
-- **50 % Chance**, nicht verbraucht zu werden
-
-**Mace Combo**
-- Jeder Mace Smash:
-    - Erhöht temporär den Stärke-Effekt um **+1 Level**
-
-**Death Ban**
-- Getötete Spieler werden **permanent gebannt**
 
 ---
 
@@ -384,3 +364,23 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 **Parasitenimmunität**
 - Slowness, Weakness und Poison wirken nicht auf dich
 - Effekte werden sofort beim Anwenden gecancelt
+
+---
+
+## 🏗️ Architect Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Excavation**
+- Abbaufläche: **5×3 Blöcke** *(statt 3×3)*
+- Dauer: **30 Sekunden** *(statt 20)*
+- Unterstützt zusätzlich Erde, Sand und Kies
+
+**Blueprint**
+- Line: 9×1; Wall und Floor: jeweils 5×5
+- Neuer Modus Frame: hohler 7×5-Rahmen
+
+### 💫 Passive Ability Changes
+
+**Extended Reach**
+- Permanent **+2 Blöcke Baureichweite**, solange die Essence aktiv ist

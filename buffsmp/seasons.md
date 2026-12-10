@@ -11,7 +11,7 @@ Ein Rückblick auf die bisherigen BuffSMP-Seasons und das, was sie besonders gem
 - **Grinding** baut mit Mining Frenzy zusammenhängende Erzadern und kurze Tunnel ab.
 - Für normale **Buff-Tokens** brauchst du zwei Buff-Fragmente. Spielzeitziele und Quest-Events bringen zusätzliche Belohnungen.
 
-[Infos zum Beitritt](/buffsmp/join.md)
+[Ankündigungen zum Beitritt im Buffed Discord](https://discord.gg/RqK8Yuaxkm)
 
 ---
 
