@@ -26,7 +26,7 @@ BuffSMP ist der nächste geplante große SMP von Buffed. In Season 8 kehrt das *
 - **Buff-Fragmente** sind die neue Zutat für normale Buff-Tokens; sie kosten im Shop 1 BuffPoint und werden auch über Belohnungskisten vergeben.
 - **Punkte-Shop überarbeitet:** Tokens, Essences und Items haben eigene Kategorien und angepasste Preise.
 - **Tages- und Wochenziele** belohnen aktive Spielzeit mit BuffPoints, Erfahrung, Meilensteinen und Kisten.
-- **Drei Kistenstufen** — Funken, Flammen und Inferno — öffnen sich mit einer kurzen Roulette-Animation.
+- Die drei Kistenstufen **Funken, Flammen und Inferno** öffnen sich mit einer kurzen Roulette-Animation.
 - Das frühere **Bounty-System des BuffSMP-Plugins wurde entfernt**.
 
 Der Code-Stand kann sich bis zum Saisonstart noch ändern. Details zu Fortschritt und Belohnungen findest du im [Belohnungs-Guide](/buffsmp/rewards.md) und zum [Buff-Token-Crafting](/buffsmp/recipes.md).
@@ -39,17 +39,17 @@ Der Code-Stand kann sich bis zum Saisonstart noch ändern. Details zu Fortschrit
 
 #### **📖 Ich will mehr über das System verstehen**
 
-1. Lies die [Network Rules](/hub/network-rules.md) — gelten netzwerkweit.
-2. Lies die [BuffSMP Rules](/buffsmp/rules.md) — gelten zusätzlich nur hier.
-3. Verstehe die [Systemübersicht](/buffsmp/system-overview.md) — Punkte, Shop, Commands.
-4. Schau dir den [Buff Guide](/buffsmp/buff-guide.md) an — alle Buffs im Überblick.
+1. Lies die [Network Rules](/hub/network-rules.md): Sie gelten netzwerkweit.
+2. Lies die [BuffSMP Rules](/buffsmp/rules.md): Sie gelten zusätzlich auf BuffSMP.
+3. Verstehe die [Systemübersicht](/buffsmp/system-overview.md) mit Punkten, Shop und Commands.
+4. Im [Buff Guide](/buffsmp/buff-guide.md) findest du alle Buffs im Überblick.
 
 #### **🎯 Ich kenne mich aus**
 
-- [Buff Guide](/buffsmp/buff-guide.md) — Alle Buffs und Fähigkeiten.
-- [Essence Guide](/buffsmp/essence-guide.md) — Verstärkungen für Buffs.
-- [Altar & Ritual](/buffsmp/altar-ritual.md) — Buffs aktivieren und freischalten.
-- [Rezepte](/buffsmp/recipes.md) — Crafting-Rezepte.
+- [Buff Guide](/buffsmp/buff-guide.md): Alle Buffs und Fähigkeiten.
+- [Essence Guide](/buffsmp/essence-guide.md): Verstärkungen für Buffs.
+- [Altar & Ritual](/buffsmp/altar-ritual.md): Buffs aktivieren und freischalten.
+- [Rezepte](/buffsmp/recipes.md): Crafting-Rezepte.
 
 <!-- tabs:end -->
 
@@ -58,7 +58,7 @@ Der Code-Stand kann sich bis zum Saisonstart noch ändern. Details zu Fortschrit
 ## 📚 Alle Sektionen
 
 ### 📜 [BuffSMP Rules](/buffsmp/rules.md)
-Server-spezifische Regeln — Combat, Items, Bases, Teaming und besondere Items.
+Server-spezifische Regeln für Combat, Items, Bases, Teaming und besondere Items.
 
 ### 🚪 [Beitritt](/buffsmp/join.md)
 Starttermin, aktuelle Zugangsdaten und Beitrittsprozess für Season 8.

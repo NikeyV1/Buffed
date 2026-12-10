@@ -1,6 +1,6 @@
 # BuffSMP Rules
 
-These rules apply **only to BuffSMP**. They do not replace the Buffed Network Rules — they add on top of them. Every player on BuffSMP is bound by both documents at all times.
+These rules apply **only to BuffSMP**. They supplement the Buffed Network Rules. Every player on BuffSMP is bound by both documents at all times.
 
 > Before reading this, make sure you have read and understood the **Buffed Network Rules**. Network Rules always take priority. Nothing written here can override them.
 
@@ -11,7 +11,7 @@ These rules apply **only to BuffSMP**. They do not replace the Buffed Network Ru
 - No combat logging. No danger logging.
 - No Elytra or Riptide trident in combat or while in a danger zone.
 - No explosives in PvP: Crystals, Anchors, Beds, Minecarts. **TNT traps are allowed everywhere.**
-- No abusing mechanics in fights — including but not limited to excessive ender pearl spam.
+- No abusing mechanics in fights, including but not limited to excessive ender pearl spam.
 - No camping or harming AFK players.
 - No water-running or lava-running mechanics.
 - No `/gsit` or similar sit-plugin abuse during combat.
