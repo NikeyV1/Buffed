@@ -1,8 +1,9 @@
 * [🏠 Home](/)
 * [🧭 Network](/hub/network.md)
+* [⚔️ BuffSMP · Season 8](/buffsmp/)
 * Archiv
   * [⚔️ Strength SMP · THE LAST EYE](/strength/)
-  * [⚔️ BuffSMP · Season 7](/buffsmp/)
+  * [⚔️ BuffSMP · Season-Historie](/buffsmp/seasons.md)
   * [🌿 Vanilla SMP](/vanilla/)
 * Links
   * [💬 Discord](https://discord.gg/RqK8Yuaxkm)

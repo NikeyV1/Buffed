@@ -9,15 +9,13 @@ These rules apply **only to BuffSMP**. They do not replace the Buffed Network Ru
 ## A. COMBAT RULES
 
 - No combat logging. No danger logging.
-- No Elytra in combat or while in a danger zone.
-- No Riptide trident in fights.
-- No explosives in PvP: Crystals, Anchors, Beds, Minecarts. **TNT traps are allowed** when used as base defense — not as a combat weapon.
+- No Elytra or Riptide trident in combat or while in a danger zone.
+- No explosives in PvP: Crystals, Anchors, Beds, Minecarts. **TNT traps are allowed everywhere.**
 - No abusing mechanics in fights — including but not limited to excessive ender pearl spam.
 - No camping or harming AFK players.
 - No water-running or lava-running mechanics.
 - No `/gsit` or similar sit-plugin abuse during combat.
-- After dying or fleeing a fight, you may only re-engage after **20 minutes**.
-- If a player or staff says **"land"**, you must land immediately. Refusal is treated as elytra-in-combat.
+- If a player or staff member asks you to land, you must land immediately. Refusal is treated as using an Elytra in combat.
 
 *These rules are not exhaustive. BuffSMP staff may take action against any combat behavior deemed harmful, disruptive, or against the spirit of the server, even if not explicitly listed.*
 
@@ -25,13 +23,14 @@ These rules apply **only to BuffSMP**. They do not replace the Buffed Network Ru
 
 ## B. ITEMS & LIMITS
 
+- Do not store items used in PvP in Shulker Boxes, except briefly for transportation.
 - No debuff potions, including Invisibility.
 - No debuff or tipped arrows.
 - Maximum **6 totems** per fight.
 - Maximum **3 stacks of XP bottles** per fight.
 - Maces are forbidden.
-- No repairing armor with anything other than XP bottles. No mending exploit, no anvil-cycling tricks.
-- **Server kit balance applies.** Players must follow the intended kit. Off-kit combinations (e.g., Netherite armor + Shield) are not allowed unless a staff member has explicitly granted an exception in writing.
+- Armor and shields may only be repaired using XP bottles. No mending exploits or anvil-cycling tricks.
+- Do not swap or replace armor or shields during a fight, including when they are damaged or broken.
 
 *These rules are not exhaustive. BuffSMP staff may take action against any item-related behavior deemed harmful, disruptive, or against the spirit of the server, even if not explicitly listed.*
 
@@ -40,10 +39,10 @@ These rules apply **only to BuffSMP**. They do not replace the Buffed Network Ru
 ## C. WORLD & BASES
 
 - Bases must be visible and reachable. No fully hidden or inaccessible bases.
-- Bases must be within **6,000 blocks of spawn**.
-- No stasis chamber abuse.
-- No griefing.
-- No excessive or unnecessary stealing. Targeted theft as part of legitimate rivalry is acceptable — emptying a casual player's chests for no reason is not.
+- Bases must be within **6,000 blocks of spawn** (radius measured from spawn).
+- Stasis chambers may not be used to teleport a player back to a stored location. Using them for purposes such as loading chunks is allowed, provided they are not used for player teleportation.
+- No griefing (including minor damage or changes to another player's property).
+- No stealing: do not take any items belonging to another player without their permission.
 
 *These rules are not exhaustive. BuffSMP staff may take action against any world-related behavior deemed harmful, disruptive, or against the spirit of the server, even if not explicitly listed.*
 
@@ -53,8 +52,7 @@ These rules apply **only to BuffSMP**. They do not replace the Buffed Network Ru
 
 - No cross-teaming with other groups during fights or events.
 - No mega-teams. Ideal team size is **3 players**. Staff may intervene if a larger grouping persists and affects server balance.
-- No unfair PvP mechanics (mechanic abuse, kit-stuffing, off-kit gear).
-- No constant running from abilities or fights to avoid death — sustained avoidance counts as combat evasion.
+- Do not deliberately prolong fights unnecessarily. This includes repeatedly or continuously running without a clear attempt to escape, such as running in circles or back and forth. Tactical retreats to heal or reposition, and genuine attempts to escape, remain allowed.
 - No kill farming. No killing yourself in combat.
 - No behavior intended to ruin fun or pressure players into quitting. Rivalry is part of the game; targeted harassment campaigns are not.
 
@@ -62,23 +60,22 @@ These rules apply **only to BuffSMP**. They do not replace the Buffed Network Ru
 
 ---
 
-## E. BOUNTIES & UNIQUE ITEMS
-
-### Bounties
-
-- No abuse, farming, or private agreements involving bounties.
-- Bounties may only be claimed through legitimate PvP — no staged kills, arranged deaths, or deals.
-
-### Unique / Special Items
+## E. UNIQUE / SPECIAL ITEMS
 
 - Unique items must always be in the inventory of an **active player**.
 - The holder must be regularly active, especially during peak hours.
-- Extended inactivity may result in the item being transferred or removed by staff.
 - Avoiding fights, hiding the item, or refusing to take risks in order to protect it creates an unfair advantage and is not allowed.
 - No private agreements, safekeeping deals, or non-aggression pacts built around unique items.
 
-*These rules are not exhaustive. BuffSMP staff may take action against any behavior involving bounties or unique items deemed harmful, disruptive, or against the spirit of the server, even if not explicitly listed.*
+*These rules are not exhaustive. BuffSMP staff may take action against any behavior involving unique items deemed harmful, disruptive, or against the spirit of the server, even if not explicitly listed.*
 
 ---
 
-**Last updated:** April 28, 2026
+## F. SPAWN PROTECTION
+
+- Do not harm players with spawn protection unless they damage another player.
+- Do not use spawn protection to harass or interfere with other players or gain an unfair advantage.
+
+---
+
+**Last updated:** November 10, 2026

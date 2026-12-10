@@ -41,7 +41,10 @@ Das frühere Lebenssystem wurde durch ein **Punkte-System** ersetzt. Jeder Spiel
 
 #### 🗡️ Spieler töten
 
-- Standardmäßig erhält der Killer **+3 Punkte**
+- Bei einem Opfer mit mindestens **3 Punkten** erhält der Killer **+3 Punkte**.
+- Bei einem Opfer mit **0 bis 2 Punkten** erhält der Killer **+2 Punkte**.
+- Bei einem Opfer mit negativen Punkten erhält der Killer **+1 Punkt**.
+- Bei einem Opfer auf **−5 Punkten** gibt es keinen Punktetransfer.
 
 #### ☠️ Sterben
 
@@ -49,25 +52,31 @@ Der Punkteverlust hängt vom aktuellen Punktestand ab:
 
 **Wenn der Spieler ≥ 0 Punkte hat:**
 
-- Normaler Verlust: **−3 Punkte**
-- Sonderregel:
-  Würde der Tod direkt ins Minus führen, werden stattdessen nur **−2 Punkte** abgezogen
+- Ab **3 Punkten**: **−3 Punkte**.
+- Bei **1 oder 2 Punkten**: **−2 Punkte**, der Kontostand wird dabei bei 0 begrenzt.
+- Bei genau **0 Punkten**: **−2 Punkte**; dadurch kann der Kontostand auf −2 fallen.
 
 ---
 
 ### Unter 0 Punkten
-- Spieler mit negativen Punkten verlieren pro Tod nur **−1 Punkt**
-- Das System stoppt bei **−5 Punkten** (kein weiterer Verlust)
+- Spieler mit negativen Punkten verlieren pro Tod **−1 Punkt**.
+- Das System stoppt bei **−5 Punkten** (kein weiterer Verlust).
 
 ---
 
 ## 🛒 Shop-System (`/points shop`)
 
-Punkte können ausgegeben werden für:
+Der Punkte-Shop ist in drei Bereiche aufgeteilt:
 
-- **Buff Tokens:** Ermöglichen das Kaufen eines Buff-Tokens
-- **Buff Items:** Direkte Buff-Items oder Hilfsmittel
-- **Essencen:** Kaufe Essences für den Buff
+- **Buff Tokens:** je nach Buff **6, 8 oder 10 BuffPoints**. Dragon und Trickster werden nicht als Shop-Token angeboten.
+- **Buff Essences:** je nach Buff **12, 20, 24 oder 30 BuffPoints**.
+- **Buff Items:** unter anderem Ritual-Pergament (8), Revive Beacon (20), Buff-Fragment (1), Reroll Book (3), Buff Swapper (5), Player Tracker (5) und Netherite-Barren (2).
+
+### Buff-Fragmente
+
+Ein **Buff-Fragment** wird für normale Buff-Token benötigt. Es kostet **1 BuffPoint** im Shop; Belohnungskisten können ebenfalls Fragmente enthalten. Für ein normales Buff-Token brauchst du **2 Fragmente**, **6 Diamantblöcke** und das jeweilige Basis-Item. Das Dragon-Token verwendet ein separates Rezept. Der Trickster besitzt im aktuellen Plugin-Code kein Token-Crafting-Rezept.
+
+Die vollständigen Rezepte und die noch ausstehenden neuen Rezeptbilder stehen im [Rezept-Guide](/buffsmp/recipes.md).
 
 ---
 
@@ -82,9 +91,18 @@ Kurzer Überblick über zentrale Commands des Buff-Systems:
   Zeigt alle Buffs und ob sie bereits per Ritual freigeschaltet wurden.
   Dient der Übersicht über den aktuellen Server-Fortschritt.
 
+- **`/buffinfo`**
+  Zeigt eine Erklärung zum eigenen Buff.
+
+- **`/event`**
+  Zeigt das aktuelle Quest-Event und seinen Fortschritt.
+
 - **`/points`**
   Verwaltung des Punktesystems:
   Punktestand einsehen, **Shop öffnen**, Punkte ausgeben oder bezahlen.
+
+- **`/streak`**
+  Zeigt Tagesziel, Wochenfortschritt, Meilensteine und verfügbare Belohnungskisten.
 
 ---
 
@@ -92,28 +110,27 @@ Kurzer Überblick über zentrale Commands des Buff-Systems:
 
 - **Revive Beacon:** Belebt gebannte Spieler wieder; selten erhältlich und wird beim Einsatz verbraucht.
 - **Warden Shard:** Droppt zu 30 % von einem getöteten Warden; benötigt für den Warden Buff.
-- **Reroll Book:** Tauscht den aktuellen Buff gegen einen neuen zufälligen, sofern alle rerollbaren Buffs einmal durch ein Ritual freigeschaltet wurden.
-- **Tokens:** Ermöglichen die gezielte Auswahl eines Buffs; sehr teuer, aber präzise.
+- **Buff-Fragment:** Shop- und Kistenbelohnung; Zutat für normale Buff-Token.
+- **Reroll Book:** Tauscht den aktuellen Buff gegen einen anderen zufälligen Buff aus dem Reroll-Pool. Das eigene Buff-Item muss im Inventar sein und wird beim Tausch verbraucht.
+- **Tokens:** Ermöglichen die gezielte Auswahl eines Buffs. Normale Tokens gibt es im Shop oder über das jeweilige Crafting-Rezept.
 - **Buff Swapper:** Tauscht aktive Buffs inklusive zugehöriger Buff-Items zwischen zwei Spielern.
+
+> **Belohnungen**
+> Tages- und Wochenziele, aktive Spielzeit-Meilensteine und Kisten sind im [Belohnungs-Guide](/buffsmp/rewards.md) erklärt.
 
 ### 🧭 Player Tracker
 
 #### Nutzung
 - **Rechtsklick** mit dem Kompass → öffnet Übersicht aller Online-Spieler
 - **Spieler auswählen** → Kompass zeigt für **30 Minuten** auf diesen Spieler
-- Danach wird der Kompass **verbraucht** und kann nicht erneut genutzt werden
+- Der Tracker ist für eine einmalige Nutzung vorgesehen; ein bereits benutzter Kompass wird beim erneuten Benutzen entfernt.
+- Das Tracking endet nach 30 Minuten oder wenn Jäger oder Ziel stirbt beziehungsweise den Server verlässt. Das Ziel erhält anschließend eine 30-minütige Tracking-Sperre.
 
 #### Teleport-Funktion
-- Falls das Ziel mehr als **300 Blöcke entfernt** ist, kann per Rechtsklick in die Nähe teleportiert werden
+- Bei einem Ziel in derselben Welt ist der Teleport erst ab **300 Blöcken Entfernung** möglich; bei unterschiedlichen Welten wird diese Entfernungsprüfung nicht angewandt.
 - **Einschränkung:** Teleport-Funktion erst **5 Minuten nach Start des Trackings** verfügbar
 
 #### Dimensionen
 - Befindet sich das Ziel in der **Overworld**, darf es diese Dimension nicht mehr verlassen, solange das Tracking aktiv ist
 
-#### Verhalten während des Trackings
-- Das Ziel darf sich nicht dauerhaft durch folgende Methoden entziehen:
-    - Weglaufen ohne Interaktion
-    - Permanentes Hochbauen
-    - Sich verbunkern
-- Gelegentliche Fluchtversuche sind erlaubt, dauerhaftes Entkommen widerspricht der vorgesehenen Tracker-Funktion
-- Das Ziel und die trackende Person sind während des Trackings in Combat
+Die Regeln zum Verhalten im Kampf stehen in den [BuffSMP Rules](/buffsmp/rules.md).

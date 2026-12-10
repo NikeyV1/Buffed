@@ -1,7 +1,7 @@
 * [← Server-Archive](/README.md)
 * [🌐 Network & Beitritt](/hub/network.md)
 * [⚔️ Strength SMP · Archiv](/strength/README.md)
-* [⚔️ BuffSMP · Season-7-Archiv](/buffsmp/README.md)
+* [⚔️ BuffSMP · Season-Historie](/buffsmp/seasons.md)
 
 * **🌿 VANILLA SMP · ARCHIV**
   * [Übersicht · Offline](/vanilla/README.md)

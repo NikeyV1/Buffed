@@ -12,7 +12,7 @@ Die Adresse verbindet dich mit dem **Network**. Den gewünschten Server wählst 
 2. Trage `buffed.mineserver.top` als Serveradresse ein und verbinde dich.
 3. Nutze die Angebote, die in der Lobby verfügbar sind.
 
-Die Survival-Seasons von Strength SMP, BuffSMP und Vanilla SMP sind beendet beziehungsweise offline. Ihre Wiki-Seiten bleiben als Archive erhalten. Aktuelle Informationen und Ankündigungen findest du im [Discord](https://discord.gg/RqK8Yuaxkm).
+Strength SMP und Vanilla SMP sind beendet beziehungsweise offline. **BuffSMP Season 8** ist in Entwicklung und startet voraussichtlich am **18. Dezember 2026**. Zugang und Serverversion werden vor dem Start bekanntgegeben. Aktuelle Ankündigungen findest du im [Discord](https://discord.gg/RqK8Yuaxkm).
 
 Die [Network Rules](/hub/network-rules.md) gelten netzwerkweit. Die jeweiligen Server-Regeln ergänzen sie, soweit ein Server-Angebot aktiv ist.
 
@@ -27,5 +27,5 @@ Die [Network Rules](/hub/network-rules.md) gelten netzwerkweit. Die jeweiligen S
 
 - [Network Rules](/hub/network-rules.md)
 - [Strength SMP: Archiv](/strength/README.md)
-- [BuffSMP: Archiv](/buffsmp/README.md)
+- [BuffSMP: Season 8](/buffsmp/README.md)
 - [FAQ](/hub/faq.md)

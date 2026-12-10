@@ -5,16 +5,25 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 ## 📘 Detaillierte Buff-Beschreibungen
 
 ### Grinding Buff
-- **Rechtsklick:** Haste II für 30 Sekunden *(120 Sek)*
+- **Rechtsklick – Mining Frenzy:** Haste II für 30 Sekunden; zusammenhängende Erzadern werden abgebaut, bei passendem Gestein bis zu zwei zusätzliche Blöcke in die Tiefe *(120 Sek)*
+- **Sneaken beim Abbauen:** Verhindert den zusätzlichen Ader- und Tunnelabbau.
 - **Passiv:**
     - Permanent *Hero of the Village II*
     - Auto-Smelt bei Erzen
 
 ---
 
+### Architect Buff
+- **Item:** Netherite-Spitzhacke
+- **Rechtsklick – Excavation:** Baut für 20 Sekunden geeignete Baumaterialien in einer 3×3-Fläche ab; Erze und Funktionsblöcke sind ausgenommen *(100 Sek)*.
+- **Sneak + Rechtsklick – Blueprint:** Aktiviert für 45 Sekunden einen Baumodus *(135 Sek)*. Mit Baumaterial in der Offhand platziert Rechtsklick mehrere Blöcke; Sneak + Rechtsklick wechselt zwischen Line (5×1), Wall (3×3) und Floor (3×3).
+- **Passiv:** Verbrauchte Baumaterialien in der Offhand werden aus dem Inventar nachgefüllt.
+
+---
+
 ### Magic Buff
 - **Rechtsklick:** +6 Herzen für 45 Sekunden + volle Heilung *(150 Sek)*
-- **Rechtsklick + Sneaken:** Spawnt einen mächtigen Zombie *(100 Sek)*
+- **Rechtsklick + Sneaken:** Spawnt einen mächtigen Zombie *(120 Sek)*
 
 ---
 
@@ -25,9 +34,10 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 ---
 
 ### Tank Buff
-- **Rechtsklick:** Resistenz II + Absorption II für 30 Sekunden *(100 Sek)*
+- **Rechtsklick + Sneaken:** Resistenz II + Absorption II für 30 Sekunden *(100 Sek)*
 - **Passiv:**
-    - Schildbruch stößt Angreifer zurück und verursacht Schaden *(30 Sek)*
+    - Das Tank-Schild hat Haltbarkeit, Mending und Unbreaking III. Ist es aufgebraucht, kann es bis zur Reparatur nicht benutzt werden, bleibt aber erhalten.
+    - Wird das Schild deaktiviert, wird der Angreifer zurückgestoßen und erhält Schaden *(35 Sek Cooldown)*
 
 ---
 
@@ -63,7 +73,7 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 ### Assassin Buff
 - **Sneak + Rechtsklick auf Spieler:**
     - Teleport hinter Ziel
-    - Slowness + No-Jump (5 Sek) *(80 Sek)*
+    - Slowness I + Nausea I für 8 Sekunden, Schaden und kurzzeitig kein Springen *(80 Sek)*
 - **Rechtsklick auf Spieler:**
     - Headwebt den Gegner *(25 Sek)*
 - **Passiv:** Enderperlen fliegen durch Entities
@@ -112,11 +122,11 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
 ---
 
 ### Adventurer Buff
-- **Rechtsklick:** Für 20 Sekunden werden komplette Bäume automatisch gefällt, sobald ein einzelner Log abgebaut wird *(100 Sek)*
+- **Rechtsklick:** Für 20 Sekunden werden Bäume automatisch gefällt, sobald ein Log abgebaut wird; pro Baum-Abbau höchstens **4.096 Logs** *(80 Sek)*
 - **Rechtsklick + Sneaken:**
     - Speed II
     - Dolphin's Grace I
-    - Fire Resistance I *(20 Sek)*
+    - Fire Resistance I für 20 Sekunden *(90 Sek Cooldown)*
       * Darf nicht zum Weglaufen aus Kämpfen benutzt werden
 - **Passiv:**
     - Blöcke landen direkt im Inventar

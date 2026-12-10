@@ -6,7 +6,8 @@
 
 - 🌐 Network-Einstieg: `buffed.mineserver.top`
 - 📜 Network Rules und eigene Server-Regeln
-- 📚 Strength SMP nach THE LAST EYE, BuffSMP und Vanilla SMP im Archiv
+- ⚔️ BuffSMP Season 8 in Entwicklung, Start geplant am 18. Dezember 2026
+- 📚 Strength SMP nach THE LAST EYE und Vanilla SMP im Archiv
 
 [Discord](https://discord.gg/RqK8Yuaxkm)
 [Wiki starten](/README.md)

@@ -3,7 +3,7 @@
 ## 🌐 Allgemein
 
 ### Welche Server gibt es?
-Strength SMP ist nach dem Event THE LAST EYE abgeschlossen. BuffSMP Season 7 und der Vanilla SMP sind ebenfalls beendet beziehungsweise offline. Die Wiki-Seiten bleiben im [Server-Archiv](/README.md) erhalten.
+BuffSMP Season 8 ist in Entwicklung und soll am **18. Dezember 2026** starten. Strength SMP ist nach THE LAST EYE abgeschlossen; der Vanilla SMP ist offline. Die früheren Seasons bleiben im [Server-Archiv](/README.md) erhalten.
 
 ### Wo gelten die Network Rules?
 **Überall** — auf jedem Buffed-Server, im Discord und in jedem offiziellen Channel. Siehe [Network Rules](/hub/network-rules.md).
@@ -22,7 +22,7 @@ Verweigern, Disconnect oder Modifikation des Systems = Ban. Details in den [Netw
 ## 🚪 Beitritt
 
 ### Wie joine ich einen Server?
-`buffed.mineserver.top` führt ins Network. Die früheren Survival-SMPs sind beendet beziehungsweise offline. Aktuelle Ankündigungen findest du im [Discord](https://discord.gg/RqK8Yuaxkm).
+`buffed.mineserver.top` führt ins Network. BuffSMP Season 8 ist noch nicht gestartet; Zugangsdaten und Beitrittsprozess werden vor dem Start bekanntgegeben. Aktuelle Ankündigungen findest du im [Discord](https://discord.gg/RqK8Yuaxkm).
 
 - [Network & Beitritt](/hub/network.md)
 - [Server-Archive](/README.md)
@@ -31,7 +31,7 @@ Verweigern, Disconnect oder Modifikation des Systems = Ban. Details in den [Netw
 Aktuelle Versionsvorgaben werden im Network und in den [Network Rules](/hub/network-rules.md) bekanntgegeben. Frühere Server-Versionen sind in den jeweiligen Archiven dokumentiert.
 
 ### Welche Regeln gelten auf den Servern?
-Die [Network Rules](/hub/network-rules.md) gelten netzwerkweit. Die Server-Regeln in den Wiki-Archiven beziehen sich auf die jeweilige frühere Season.
+Die [Network Rules](/hub/network-rules.md) gelten netzwerkweit. Die [BuffSMP Rules](/buffsmp/rules.md) ergänzen sie für BuffSMP; archivierte Server-Regeln beziehen sich auf die jeweiligen früheren Seasons.
 
 ---
 

@@ -19,6 +19,10 @@ Das Wiki für das Buffed Network: Spielmodi, Regeln und vergangene SMP-Seasons.
 
 Die [Network Rules](/hub/network-rules.md) gelten auf dem gesamten Network. Aktuelle Informationen zu den Spielmodi findest du im [Discord](https://discord.gg/RqK8Yuaxkm).
 
+## 🚧 BuffSMP · Season 8
+
+Die nächste BuffSMP-Season ist in Entwicklung und startet voraussichtlich am **18. Dezember 2026**. [Zur Season-8-Übersicht →](/buffsmp/README.md)
+
 ## 🗂️ Frühere SMP-Seasons
 
 Die SMPs laufen als eigene Seasons. Ihre Anleitungen und Regeln bleiben nach dem Ende hier zum Nachlesen erhalten.
@@ -30,11 +34,11 @@ Die SMPs laufen als eigene Seasons. Ihre Anleitungen und Regeln bleiben nach dem
     <div class="desc">Die Season endete mit dem Abschluss-Event THE LAST EYE. Das Wiki bleibt als Archiv erhalten.</div>
     <div class="meta">Strength-SMP-Archiv ansehen →</div>
   </a>
-  <a href="#/buffsmp/" class="server-card">
+  <a href="#/buffsmp/seasons" class="server-card">
     <h3>⚔️ BuffSMP</h3>
     <span class="status offline">⚫ OFFLINE · Season 7 beendet</span>
     <div class="desc">Buffs, Essences und Rituale. Das Wiki und die Season-Inhalte bleiben im Archiv.</div>
-    <div class="meta">BuffSMP-Archiv ansehen →</div>
+    <div class="meta">Season-Historie ansehen →</div>
   </a>
   <a href="#/vanilla/" class="server-card">
     <h3>🌿 Vanilla SMP</h3>

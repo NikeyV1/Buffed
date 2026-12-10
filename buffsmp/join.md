@@ -1,69 +1,16 @@
 # 🚪 Beitritt zu BuffSMP
 
 > [!IMPORTANT]
-> **BuffSMP Season 7 ist beendet** — aktuell kann man nicht joinen. Die folgende Anleitung dient als Referenz für künftige Seasons. Updates kommen im [Discord](https://discord.gg/RqK8Yuaxkm).
+> **Season 8 ist noch nicht gestartet.** Der Start ist für den **18. Dezember 2026** geplant. Ein Beitritt ist vorher nicht möglich.
 
-BuffSMP ist ein **semi-privater Server**. Um zu joinen, musst du den **Application-Prozess** durchlaufen.
+## Zugangsdaten und Freischaltung
 
----
+Die Minecraft-Version, Serveradresse und der Beitrittsprozess für Season 8 stehen noch nicht fest. Sobald diese Informationen bestätigt sind, werden sie hier und im [Buffed Discord](https://discord.gg/RqK8Yuaxkm) veröffentlicht.
 
-## 📝 So joinst du (wenn der Server live ist)
+Der Application- und In-Game-Unlock-Ablauf aus Season 7 ist historisch und gilt für Season 8 erst wieder, wenn er erneut angekündigt wird.
 
-### Schritt 1: Discord beitreten
+## Vor dem Saisonstart
 
-Tritt dem Buffed Discord bei: [discord.gg/RqK8Yuaxkm](https://discord.gg/RqK8Yuaxkm)
-
-### Schritt 2: Application ausfüllen
-
-Im Discord findest du den Application-Channel. Die Application besteht aus **5 kurzen Fragen** zu:
-
-- Deinem Minecraft-Namen
-- Wie du auf den Server aufmerksam wurdest
-- Deiner PvP/SMP-Erfahrung
-- Warum du joinen willst
-- Vouches von bestehenden Mitgliedern *(falls vorhanden — nicht zwingend nötig)*
-
-### Schritt 3: Auf Freischaltung warten
-
-- Nahezu alle Applications werden **angenommen**.
-- Ausnahmen gibt es nur bei **negativen Vouches** oder klaren Red Flags.
-- Bearbeitung erfolgt **manuell** — meist innerhalb von 24 Stunden.
-
-### Schritt 4: Server joinen
-
-Nach Freigabe:
-1. Joine den Server mit der dann aktuellen IP
-2. Du landest zunächst in einem **Limbo-Bereich**
-3. Ein Staff-Mitglied schaltet dich **manuell ingame frei**
-
----
-
-## ⚠️ Was du beachten solltest
-
-> [!WARNING]
-> Vor dem Beitritt solltest du **mindestens die [Network Rules](/hub/network-rules.md)** und die **[BuffSMP Rules](/buffsmp/rules.md)** gelesen haben.
-
-- Nur **ein Account pro Spieler** — Alt-Accounts sind nicht erlaubt.
-- **Cracked / Offline-Mode** wird nicht unterstützt.
-- Du brauchst einen **Java-Edition Minecraft Account**.
-
----
-
-## ❓ Häufige Fragen
-
-### Wie lange dauert die Freischaltung?
-In der Regel **unter 24 Stunden**, meistens deutlich schneller wenn Staff online ist.
-
-### Was passiert wenn meine Application abgelehnt wird?
-Du bekommst per Discord-DM eine Begründung. In den meisten Fällen kannst du nach einer Wartezeit erneut applyen.
-
-### Muss ich auf Englisch antworten?
-Nein, **Deutsch oder Englisch** sind beide okay.
-
-### Brauche ich Vouches?
-Nein, aber sie helfen. Wenn dich jemand bereits aus dem Discord kennt und für dich vouched, beschleunigt das die Bearbeitung.
-
----
-
-> [!TIP]
-> Probleme oder Fragen zur nächsten Season? Öffne ein **Ticket im Discord** — Staff hilft schnell weiter.
+- Lies die [BuffSMP Rules](/buffsmp/rules.md) und die [Network Rules](/hub/network-rules.md).
+- Schau in die [Season-Übersicht](/buffsmp/seasons.md), wenn du den Entwicklungsstand verfolgen möchtest.
+- Nutze für bestätigte Startinfos den [Discord](https://discord.gg/RqK8Yuaxkm).

@@ -1,22 +1,35 @@
-# ⚔️ BuffSMP – Archiv
+# ⚔️ BuffSMP – Season 8 in Entwicklung
 
-**Season 7 — Beendet**
+**Geplanter Start: 18. Dezember 2026**
 
-Willkommen im BuffSMP-Wiki. BuffSMP ist ein semi-privater SMP mit einem einzigartigen **Buff-System** — jeder Spieler bekommt eine besondere Fähigkeit, die seinen Spielstil definiert.
+BuffSMP ist der nächste geplante große SMP von Buffed. In Season 8 kehrt das **Buff-System** zurück: Jeder Spieler bekommt eine besondere Fähigkeit, die seinen Spielstil definiert.
 
 > **Wichtig**
-> **Season 7 ist beendet — der Server ist aktuell offline.** Das Wiki bleibt als Archiv erhalten. [Aktuelle Server](/README.md) findest du auf der Startseite. Neuigkeiten zu künftigen Seasons werden im [Discord](https://discord.gg/RqK8Yuaxkm) angekündigt.
+> **Season 8 hat noch nicht begonnen.** Der Start ist für den **18. Dezember 2026** geplant. Verbindungsdaten, Minecraft-Version und Beitrittsprozess werden vor dem Start bekanntgegeben. [Strength SMP](/strength/README.md) ist nach dem Abschluss-Event THE LAST EYE beendet und bleibt im Archiv.
 
 ---
 
-## 📋 Server-Info (Season 7)
+## 📋 Season-Info
 
 | | |
 |---|---|
-| **Version** | Paper 1.21.11 |
+| **Season** | 8 |
+| **Start** | Geplant für 18. Dezember 2026 |
 | **Modus** | Survival + Buffs |
-| **Zugang** | Discord-Application + In-Game Unlock |
-| **Status** | ⚫ Offline (Season 7 beendet) |
+| **Version & Zugang** | Werden vor dem Start bekanntgegeben |
+| **Status** | 🟡 In Entwicklung · noch nicht gestartet |
+
+## 🛠️ Änderungen im aktuellen Entwicklungsstand
+
+- **Architect** ergänzt das Buff-System um Flächenabbau und Blueprint-Baumodi.
+- **Grinding** baut während Mining Frenzy auch Erzadern und kurze Tunnel ab.
+- **Buff-Fragmente** sind die neue Zutat für normale Buff-Tokens; sie kosten im Shop 1 BuffPoint und werden auch über Belohnungskisten vergeben.
+- **Punkte-Shop überarbeitet:** Tokens, Essences und Items haben eigene Kategorien und angepasste Preise.
+- **Tages- und Wochenziele** belohnen aktive Spielzeit mit BuffPoints, Erfahrung, Meilensteinen und Kisten.
+- **Drei Kistenstufen** — Funken, Flammen und Inferno — öffnen sich mit einer kurzen Roulette-Animation.
+- Das frühere **Bounty-System des BuffSMP-Plugins wurde entfernt**.
+
+Der Code-Stand kann sich bis zum Saisonstart noch ändern. Details zu Fortschritt und Belohnungen findest du im [Belohnungs-Guide](/buffsmp/rewards.md) und zum [Buff-Token-Crafting](/buffsmp/recipes.md).
 
 ---
 
@@ -45,10 +58,10 @@ Willkommen im BuffSMP-Wiki. BuffSMP ist ein semi-privater SMP mit einem einzigar
 ## 📚 Alle Sektionen
 
 ### 📜 [BuffSMP Rules](/buffsmp/rules.md)
-Server-spezifische Regeln — Combat, Items, Bases, Teaming, Bounties.
+Server-spezifische Regeln — Combat, Items, Bases, Teaming und besondere Items.
 
 ### 🚪 [Beitritt](/buffsmp/join.md)
-Historischer Application-Prozess; der Server ist derzeit offline.
+Starttermin, aktuelle Zugangsdaten und Beitrittsprozess für Season 8.
 
 ### 🏆 [Seasons](/buffsmp/seasons.md)
 Season-Übersicht und Recaps vergangener Seasons.
@@ -74,6 +87,9 @@ Das zentrale Freischaltungssystem.
 
 ### [Rezepte](/buffsmp/recipes.md)
 Crafting-Rezepte aller Buff-Items.
+
+### [Tages- & Wochenbelohnungen](/buffsmp/rewards.md)
+Aktive Spielzeit, Wochenziele, Meilensteine und Belohnungskisten.
 
 ---
 

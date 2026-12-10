@@ -4,6 +4,14 @@ Ein Rückblick auf die bisherigen BuffSMP-Seasons und das, was sie besonders gem
 
 ---
 
+## 🚧 Season 8 — In Entwicklung
+
+- **Geplanter Start:** 18. Dezember 2026
+- **Status:** Noch nicht gestartet; Version und Beitritt werden bekanntgegeben.
+- Neu im Entwicklungsstand: Architect, überarbeitetes Grinding, Buff-Fragmente und Token-Rezepte sowie Quest- und Spielzeitbelohnungen.
+
+---
+
 ## 🏆 Season 7: Leech, Portal Siege und Vault Raid
 
 **Minecraft 1.21.11**

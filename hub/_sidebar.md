@@ -10,7 +10,7 @@
   <summary>Server-Archive</summary>
   <ul>
     <li><a href="#/strength/">Strength SMP · nach THE LAST EYE abgeschlossen</a></li>
-    <li><a href="#/buffsmp/">BuffSMP · Season 7 beendet</a></li>
+    <li><a href="#/buffsmp/seasons">BuffSMP · Season-Historie</a></li>
     <li><a href="#/vanilla/">Vanilla SMP · offline</a></li>
   </ul>
 </details>

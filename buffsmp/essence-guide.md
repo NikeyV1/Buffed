@@ -23,7 +23,8 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 ### 💫 Passive Ability Changes
 
 **Explosive Pfeile**
-- Pfeile verursachen beim Aufprall **Explosionen**
+- Normale Bogenpfeile verursachen beim Aufprall **Explosionen**, höchstens ein Explosivpfeil alle **3 Sekunden**
+- Der spezielle Strength Shot bleibt ebenfalls explosiv, solange die Archer Essence aktiv ist
 
 ---
 
@@ -100,11 +101,31 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 
 ### 💫 Passive Ability Changes
 
-**Doppelte Erz-Drops**
-- Erze droppen **doppelt**
+**Doppelte Drops**
+- Ausgewählte natürliche Erzblöcke, Ancient Debris und Sand liefern doppelte Drops. Selbst platzierte Blöcke erhalten diesen Bonus nicht; mit Silk Touch greift er ebenfalls nicht.
 
 **Erfahrungsbonus**
-- **20 % Chance** auf zusätzliche EXP beim Abbauen
+- **20 % Chance** auf 5 zusätzliche EXP beim Abbauen mit der Grinding-Spitzhacke
+
+---
+
+## 🏗️ Architect Essence
+
+### ⚔️ Aktive Ability Changes
+
+**Excavation**
+- Abbaufläche: **5×3 Blöcke** *(statt 3×3)*
+- Dauer: **30 Sekunden** *(statt 20)*
+- Unterstützt zusätzlich Erde, Sand und Kies
+
+**Blueprint**
+- Line: 9×1; Wall und Floor: jeweils 5×5
+- Neuer Modus Frame: hohler 7×5-Rahmen
+
+### 💫 Passive Ability Changes
+
+**Extended Reach**
+- Permanent **+2 Blöcke Baureichweite**, solange die Essence aktiv ist
 
 ---
 

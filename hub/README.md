@@ -4,7 +4,7 @@ Hier findest du den Einstieg ins Buffed Network und alles, was für jeden Buffed
 
 ## 🌐 [Network & Beitritt](/hub/network.md)
 
-`buffed.mineserver.top` führt ins Network. Die früheren Survival-Server Strength SMP, BuffSMP und Vanilla SMP sind beendet beziehungsweise offline; ihre Wiki-Seiten bleiben als Archive erhalten.
+`buffed.mineserver.top` führt ins Network. **BuffSMP Season 8** ist in Entwicklung und startet voraussichtlich am **18. Dezember 2026**. Strength SMP und Vanilla SMP bleiben als Archive erhalten.
 
 ## 📜 [Network Rules](/hub/network-rules.md)
 
@@ -18,7 +18,7 @@ Antworten zu Servern, Beitritt, Mods und Community.
   <summary>Frühere Server · Offline</summary>
   <ul>
     <li><a href="#/strength/">Strength SMP</a> – Season nach THE LAST EYE abgeschlossen; das Wiki bleibt als Archiv.</li>
-    <li><a href="#/buffsmp/">BuffSMP</a> – Season 7 beendet; frühere Systeme und Regeln im Archiv.</li>
+    <li><a href="#/buffsmp/seasons">BuffSMP</a> – frühere Seasons in der Season-Historie.</li>
     <li><a href="#/vanilla/">Vanilla SMP</a> – offline; frühere Spielsysteme und Regeln im Archiv.</li>
   </ul>
 </details>
@@ -28,7 +28,7 @@ Antworten zu Servern, Beitritt, Mods und Community.
 | Ebene | Geltungsbereich |
 | --- | --- |
 | [Network Rules](/hub/network-rules.md) | Gesamtes Netzwerk und offizielle Plattformen; haben Vorrang |
-| [BuffSMP](/buffsmp/rules.md) | Archiv des früheren BuffSMP-Regelwerks |
+| [BuffSMP](/buffsmp/rules.md) | Regeln für die geplante BuffSMP-Season |
 | [Strength SMP](/strength/rules.md) | Archivregeln der abgeschlossenen Strength-SMP-Season |
 | [Vanilla SMP](/vanilla/rules.md) | Archiv des früheren Vanilla-SMP-Regelwerks |
 

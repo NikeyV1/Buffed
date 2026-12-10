@@ -13,6 +13,12 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 
 ---
 
+### Architect Buff
+**Tags:** Utility / Bauen
+- Flächenabbau und Platzieren größerer Bauformen
+
+---
+
 ### Magic Buff
 **Tags:** Support / Defensiv
 - Heilung, Extra-Herzen und Beschwörung zur Unterstützung
