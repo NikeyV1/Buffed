@@ -62,7 +62,6 @@ These rules cover gameplay integrity across every Buffed server.
 - No X-Ray of any kind (mods, texture packs, ore highlighters, transparency tricks, exposed-cave packs).
 - No duping or bug abuse. Found a bug? Report it in a ticket — abusing it is punishable, reporting it can be rewarded.
 - No exploiting unintended game mechanics for advantage.
-  - On BuffSMP, Buffed staff may explicitly allow specific dupers or similar mechanics as exceptions to the duping and exploit rules.
 - No seed cracking or world-data extraction.
 - No causing intentional server lag, mass-bot connections, or anything that harms server performance.
 - No alt-accounts. One account per player. Exceptions only with prior written staff approval.
