@@ -42,7 +42,7 @@ These rules apply **only to BuffSMP**. They supplement the Buffed Network Rules.
 - Bases must be within **6,000 blocks of spawn** (radius measured from spawn).
 - Do not use dupers or similar mechanics unless explicitly allowed by Buffed staff.
 - Stasis chambers may not be used to teleport a player back to a stored location. Using them for purposes such as loading chunks is allowed, provided they are not used for player teleportation.
-- No griefing (including minor damage or changes to another player's property).
+- No griefing (including minor damage or changes to another player's property). If a trap or similar setup harms you, you may break only what is needed to disable it. Leave everything else untouched.
 - No stealing: do not take any items belonging to another player without their permission.
 
 *These rules are not exhaustive. BuffSMP staff may take action against any world-related behavior deemed harmful, disruptive, or against the spirit of the server, even if not explicitly listed.*
