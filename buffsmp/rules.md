@@ -40,6 +40,7 @@ These rules apply **only to BuffSMP**. They supplement the Buffed Network Rules.
 
 - Bases must be visible and reachable. No fully hidden or inaccessible bases.
 - Bases must be within **6,000 blocks of spawn** (radius measured from spawn).
+- Do not use dupers or similar mechanics unless explicitly allowed by Buffed staff.
 - Stasis chambers may not be used to teleport a player back to a stored location. Using them for purposes such as loading chunks is allowed, provided they are not used for player teleportation.
 - No griefing (including minor damage or changes to another player's property).
 - No stealing: do not take any items belonging to another player without their permission.
@@ -78,4 +79,4 @@ These rules apply **only to BuffSMP**. They supplement the Buffed Network Rules.
 
 ---
 
-**Last updated:** November 10, 2026
+**Last updated:** December 11, 2026
