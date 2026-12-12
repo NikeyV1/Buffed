@@ -103,7 +103,7 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 ### 💫 Passive Ability Changes
 
 **Lebensraub**
-- Mob-Kills heilen **10 Herzen**
+- Mob-Kills heilen **5 Herzen** (10 Lebenspunkte)
 
 **Schild-Disable**
 - Deaktivierte Schilde bleiben **länger deaktiviert**
@@ -265,7 +265,7 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
   - werden **leicht zum Pferd hingezogen**
 
 **Banner of War**
-- Verbündete in der Nähe erhalten für **20 Sekunden**:
+- Verbündete im Umkreis von **25 Blöcken** erhalten für **20 Sekunden** folgende Effekte
     - Strength II
     - Resistance I
 
@@ -295,7 +295,10 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 **Kleiner Backpack**
 - Nutzbar über `/backpack`
 - Nur solange die Essence aktiv ist
-- **Keine PvP-Items erlaubt**
+- **Keine PvP-Items erlaubt.** Der Backpack prüft auch den Inhalt von Bündeln und Shulkerkisten.
+- Gesperrt sind Rüstung, Schilde, Schwerter, Äxte, Speere, Dreizacke, Streitkolben, Bögen, Armbrüste, Pfeile, der Magic-Stab und die Leech-Sense.
+- Das gilt auch für Totems, Endkristalle, XP-Flaschen, Enderperlen, Windladungen, Spinnweben, Goldäpfel und Tränke mit Effekten.
+- Bereits eingelagerte Gegenstände kannst du weiterhin herausnehmen.
 
 ### 💫 Passive Ability Changes
 
@@ -318,6 +321,7 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 - Angreifer erhält zusätzlich Mining Fatigue I
 
 **Duel Mark**
+- Die Markierung hält **25 Sekunden**.
 - Wenn das markierte Ziel stirbt, wird der Cooldown der Duellmarke sofort zurückgesetzt
 - Markiertes Ziel kann keine Enderperlen benutzen
 - Nicht markierte Gegner machen -50% Schaden
@@ -347,14 +351,14 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 
 **Life Siphon**
 - Ein sichtbarer Partikelstrahl verbindet dich mit dem Ziel
-- Jede Sekunde des aktiven Links: 1 Herz Leben wird direkt vom Ziel auf dich übertragen
+- Solange das Ziel mehr als ein Herz hat, entziehst du ihm pro Sekunde ein Herz. Du erhältst nur so viel Leben, wie du tatsächlich entziehst.
 
 ### 💫 Passive Ability Changes
 
 **Seuchenatem**
 - Jeder Sense-Treffer hat eine 6 % Chance auf Poison II (3 Sek) beim Gegner
-- Trifft die Chance: +1.5 Herzen Sofort-Heilung
-- Ist der Gegner bereits vergiftet: +3 Herzen Sofort-Heilung
+- Bei Erfolg heilst du sofort **0,75 Herzen** (1,5 Lebenspunkte).
+- Ist der Gegner bereits vergiftet, heilst du **1,5 Herzen** (3 Lebenspunkte).
 
 **Hungrige Wunde**
 - Nach 3 Treffern in Folge auf denselben Gegner: −30 % Heilung (5 Sek) aus allen Quellen
