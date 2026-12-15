@@ -104,15 +104,12 @@ Die Tags helfen dabei, den **Spielstil** und die **Einsatzgebiete** eines Buffs 
 ---
 
 ### Architect Buff
-**Tags:** Utility / Bauen
+**Tags:** Utility
 - Flächenabbau und Platzieren größerer Bauformen
 
 ---
 
 ## 🏷️ Übersicht der Buff-Tags
-
-### 🏗️ Bauen
-- Platziert Bauformen aus vorhandenen Materialien und baut Flächen ab.
 
 ### 🔀 Hybrid
 - Kombiniert mehrere Rollen, etwa Schaden und Selbstheilung.
