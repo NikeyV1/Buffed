@@ -6,7 +6,9 @@ Offizielle Client-Mods von Nikey für das Buffed Network. Beide Mods sind **Fabr
 
 Minimap und Weltkarte mit servergesteuerten Features. Funktioniert zusammen mit Optimal Waypoints.
 
-[⬇️ wayscope-0.1.0.jar](downloads/wayscope-0.1.0.jar ':ignore')
+[⬇️ wayscope-0.1.1.jar](downloads/wayscope-0.1.1.jar ':ignore')
+
+**Neu in 0.1.1:** Spieler, die sneaken, werden auf der Minimap nicht mehr angezeigt.
 
 ## 📍 Optimal Waypoints
 
