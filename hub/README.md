@@ -10,6 +10,10 @@ Hier findest du den Einstieg ins Buffed Network und alles, was für jeden Buffed
 
 Die Basis-Regeln gelten auf allen Buffed-Servern, im Discord und auf jeder offiziellen Buffed-Plattform. Server-Regeln gelten zusätzlich und können keine Network Rule außer Kraft setzen.
 
+## 🔧 [Mods & Downloads](/hub/mods.md)
+
+Offizielle Client-Mods zum Download: Wayscope und Optimal Waypoints.
+
 ## ❓ [FAQ](/hub/faq.md)
 
 Antworten zu Servern, Beitritt, Mods und Community.

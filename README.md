@@ -50,7 +50,7 @@ Die SMPs laufen als eigene Seasons. Ihre Anleitungen und Regeln bleiben nach dem
 
 ## 🧭 Allgemeines
 
-[Network & Beitritt](/hub/network.md) · [Network Rules](/hub/network-rules.md) · [FAQ](/hub/faq.md)
+[Network & Beitritt](/hub/network.md) · [Network Rules](/hub/network-rules.md) · [Mods & Downloads](/hub/mods.md) · [FAQ](/hub/faq.md)
 
 ## 🔗 Community & Links
 
