@@ -29,6 +29,7 @@ These rules apply **only to BuffSMP**. They supplement the Buffed Network Rules.
 - Maximum **6 totems** per fight.
 - Maximum **3 stacks of XP bottles** per fight.
 - Maces are forbidden.
+- Lunge, Breach, and Knockback enchantments are forbidden.
 - Armor and shields may only be repaired using XP bottles. No mending exploits or anvil-cycling tricks.
 - Do not swap or replace armor or shields during a fight, including when they are damaged or broken.
 
