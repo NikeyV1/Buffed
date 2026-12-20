@@ -68,6 +68,7 @@ These rules apply **only to BuffSMP**. They supplement the Buffed Network Rules.
 - The holder must be regularly active, especially during peak hours.
 - Avoiding fights, hiding the item, or refusing to take risks in order to protect it creates an unfair advantage and is not allowed.
 - No private agreements, safekeeping deals, or non-aggression pacts built around unique items.
+- Buff Items taken from other players through PvP may not be kept permanently and must be returned after a reasonable time. You may ask for something in return, as long as it stays reasonable.
 
 *These rules are not exhaustive. BuffSMP staff may take action against any behavior involving unique items deemed harmful, disruptive, or against the spirit of the server, even if not explicitly listed.*
 
@@ -80,4 +81,4 @@ These rules apply **only to BuffSMP**. They supplement the Buffed Network Rules.
 
 ---
 
-**Last updated:** December 11, 2026
+**Last updated:** December 21, 2026
