@@ -6,15 +6,19 @@ Offizielle Client-Mods von Nikey für das Buffed Network. Beide Mods sind **Fabr
 
 Minimap und Weltkarte mit servergesteuerten Features. Funktioniert zusammen mit Optimal Waypoints.
 
-[⬇️ wayscope-0.1.1.jar](downloads/wayscope-0.1.1.jar ':ignore')
+[⬇️ wayscope-0.1.4.jar](downloads/wayscope-0.1.4.jar ':ignore')
 
-**Neu in 0.1.1:** Spieler, die sneaken, werden auf der Minimap nicht mehr angezeigt.
+**Neu in 0.1.4:**
+
+- Weltkarte: Regionen, die manchmal leer blieben, werden wieder angezeigt.
+- Weltkarte: Erkundete Gebiete werden zuverlässiger gespeichert.
+- Minimap: Karte, Punkte und Mob-Icons bewegen sich flüssiger und kosten weniger Leistung.
 
 ## 📍 Optimal Waypoints
 
 Waypoints und Block-Markierungen. Server können Funktionen über das Optimal-Waypoints-Plugin einschränken.
 
-[⬇️ optimalwaypoints-0.1.0-mc26.4.jar](downloads/optimalwaypoints-0.1.0-mc26.4.jar ':ignore')
+[⬇️ Optimal Waypoints auf Modrinth](https://modrinth.com/mod/optimal-waypoints)
 
 ## ⚙️ Voraussetzungen
 
@@ -29,7 +33,7 @@ Waypoints und Block-Markierungen. Server können Funktionen über das Optimal-Wa
 ## 📥 Installation
 
 1. Installiere den [Fabric Loader](https://fabricmc.net/use/installer/) für Minecraft 26.4 und die [Fabric API](https://modrinth.com/mod/fabric-api).
-2. Lade die gewünschten `.jar`-Dateien herunter.
+2. Lade die gewünschten Mods herunter.
 3. Kopiere sie in den `mods`-Ordner deiner Minecraft-Installation.
 4. Starte Minecraft mit dem Fabric-Profil.
 
