@@ -147,7 +147,7 @@ Diese Seite enthält eine vollständige Übersicht aller verfügbaren Buffs, ink
   - Der nächste direkte Treffer wird vollständig negiert
   - Der Angreifer erhält Weakness I für 5 Sekunden *(40 Sek)*
 - **Rechtsklick + Sneaken:**
-  - Markiert einen Spieler für 25 Sekunden
+  - Markiert einen Spieler für 20 Sekunden
   - Du verursachst +12 % Schaden an diesem Ziel *(80 Sek)*
 
 ---

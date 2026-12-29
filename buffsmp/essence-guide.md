@@ -321,7 +321,7 @@ Sie erweitern **aktive Abilities**, fügen **neue Effekte** hinzu oder schalten 
 - Angreifer erhält zusätzlich Mining Fatigue I
 
 **Duel Mark**
-- Die Markierung hält **25 Sekunden**.
+- Die Markierung hält **20 Sekunden**.
 - Wenn das markierte Ziel stirbt, wird der Cooldown der Duellmarke sofort zurückgesetzt
 - Markiertes Ziel kann keine Enderperlen benutzen
 - Nicht markierte Gegner machen -50% Schaden
